@@ -1,5 +1,3 @@
-That is a huge relief! Now that your `.# ForecastINPC: Mexican Inflation Forecasting (April 2026)
-
 This project focuses on forecasting the month-over-month (MoM) inflation rate of Mexico's **Índice Nacional de Precios al Consumidor (INPC)** for April 2026. The analysis utilizes historical data from the Banco de México (Banxico) API, covering the modern inflation-targeting regime (2002–present).
 
 ## 📊 Project Overview
