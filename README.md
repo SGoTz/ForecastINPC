@@ -9,6 +9,7 @@ The core objective is to compare traditional econometric time-series models agai
 *   **Random Forest Regressor:** A machine learning approach utilizing lagged features (Lags 1, 2, 3, and 12) to identify non-linear relationships.
 
 ## 🛠️ Project Structure
+```text
 ForecastINPC/
 ├── data/
 │   ├── raw/            # Original data from Banxico API
@@ -20,6 +21,7 @@ ForecastINPC/
 │   └── models.py       # (Optional) Modular model functions
 ├── requirements.txt    # Project dependencies
 └── .gitignore          # Safeguards for .env and .venv
+```
 
 ## 📈 Key Findings
 *   **Seasonality:** Both the SARIMA decomposition and the Random Forest feature importance plots confirm that **Lag 12** is the most significant predictor, validating the structural 12-month seasonality of Mexican inflation.
